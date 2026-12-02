@@ -9,7 +9,7 @@ source:
   sha256: 008e0af750faeba0427ad0d7e0079186c7afa02db6738762a2198080a486397d
 
 build:
-  number: 1
+  number: 2
   skip: true  # [win or py<30]
   # Boost is header-only here; libboost-devel provides BoostConfig.cmake for
   # find_package(Boost) under CMP0167, but its compiled-lib run_export is not needed.
@@ -37,11 +37,6 @@ requirements:
     - numpy
     - python
   run:
-    - {{ pin_compatible("triqs", max_pin="x.x") }}
-    - hdf5
-    - {{ mpi }}
-    - libblas
-    - liblapack
     - python
 
 test:
